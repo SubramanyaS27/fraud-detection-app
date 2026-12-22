@@ -1,6 +1,6 @@
 # 💳 Real-Time Financial Fraud Detection System
 
-**Live Demo:** https://fraud-detection-app-mt95.onrender.com  
+**Live Demo:** https://fraud-detection-app-mt95.onrender.com *(Free-tier Render host — first load may take 30–60 seconds to wake up.)*
 **Repository:** https://github.com/SubramanyaS27/fraud-detection-app
 
 > End-to-end ML system for fraud detection, built from data cleaning to production deployment.
